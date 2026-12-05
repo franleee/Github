@@ -71,6 +71,15 @@
   .label{display:block;margin-top:14px;font-weight:700;color:var(--blue);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
   .tag{display:inline-block;background:var(--sky);color:var(--navy);border:1px solid var(--columbia);border-radius:4px;padding:3px 11px;font-size:14px;margin:4px 6px 0 0}
 
+  /* ---------- project cards ---------- */
+  .card{position:relative;display:flex;flex-direction:column}
+  .card h3 a{color:var(--navy);text-decoration:none}
+  .card h3 a::after{content:"";position:absolute;inset:0;border-radius:10px}
+  .card:focus-within{outline:3px solid var(--red);outline-offset:3px}
+  .card h3 a:focus-visible{outline:none}
+  .card .more{margin-top:auto;padding-top:14px;font-weight:600;color:var(--blue)}
+  .card:hover .more{text-decoration:underline}
+
   /* ---------- experience: transit line ---------- */
   .line{position:relative;padding-left:44px}
   .line::before{content:"";position:absolute;left:13px;top:12px;bottom:12px;width:6px;background:var(--blue);border-radius:3px}
@@ -121,6 +130,7 @@
       <li><a href="#education">Education</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#additional">Additional</a></li>
+      <li><a href="#projects">Projects</a></li>
     </ul>
   </div>
 </nav>
@@ -272,6 +282,25 @@
       <article class="tile">
         <h3>Interests</h3>
         <p><span class="tag">Taiko Drumming</span><span class="tag">Custom PC Building</span><span class="tag">Cooking</span><span class="tag">Skiing</span></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <p class="eyebrow">04</p>
+    <h2>Selected Projects</h2>
+    <div class="grid g3">
+      <article class="tile card">
+        <span class="label" style="margin-top:0">Columbia class project</span>
+        <h3><a href="project-smart-cart.html">Predictive Smart Cart</a></h3>
+        <p>Prototype review of what happened when a shopper skipped a suggested order: the same item reappeared immediately.</p>
+        <span class="more" aria-hidden="true">View project →</span>
+      </article>
+      <article class="tile card">
+        <span class="label" style="margin-top:0">Bridebook</span>
+        <h3><a href="project-bridebook-self-serve.html">B2B self-serve website redesign</a></h3>
+        <p>Led redesign of the UK self-serve B2B website and onboarding journey with Product and Data Ops teams.</p>
+        <span class="more" aria-hidden="true">View project →</span>
       </article>
     </div>
   </section>
